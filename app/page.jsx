@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
-import { ArrowDown, ArrowRight, ArrowUpRight, Heart, Mail, MapPin, Menu, Play, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Heart, Mail, MapPin, Menu, Play, Sparkles } from './icons';
 
 const programs = [
   { n: '01', title: 'Health & wellbeing', text: 'Bringing essential care, support, and health education closer to the people who need it.', img: 'photo-1576091160399-112ba8d25d1d', tone: 'mint' },

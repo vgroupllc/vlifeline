@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowDown, ArrowRight, ArrowUpRight, Heart, Mail, MapPin, Menu, Play, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Heart, Mail, MapPin, Menu, Play, Sparkles } from '../app/icons';
 import './styles.css';
 
 const programs = [
